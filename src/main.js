@@ -18,7 +18,7 @@ document.querySelectorAll('[data-icon]').forEach(el => {
 
 const imageBase = `${import.meta.env.BASE_URL}images/`;
 const heroSlides = [
-  [imageBase + 'clinic-doctor-hero.png', '明るいクリニックで迎える架空の医師のイメージ'],
+  [imageBase + 'director-abe.jpg', '院長の阿部陽介'],
   [imageBase + 'clinic-hero.png', '木のぬくもりを感じる受付と待合室のイメージ'],
   [imageBase + 'clinic-hero.png', '自然光が差し込む開放的な待合室のイメージ'],
 ];
@@ -28,7 +28,7 @@ document.querySelectorAll('[data-slide]').forEach(button => button.addEventListe
   image.hidden = index === 2;
   document.querySelector('.hero-room').hidden = index !== 2;
   [image.src, image.alt] = heroSlides[index];
-  image.style.objectPosition = '';
+  image.classList.toggle('hero-director', index === 0);
   document.querySelectorAll('[data-slide]').forEach(item => {
     const selected = item === button;
     item.classList.toggle('active', selected);

@@ -294,3 +294,14 @@ footer .brand,footer .brand-mark svg { color:#fff; stroke:#fff; }
   .welcome h2 { font-size:19px; }
   .symptom-panel { padding:12px; gap:8px; }
 }
+
+/* Keep the director's face in frame across the portrait crops. */
+.hero-image.hero-director { object-position: 55% 42%; }
+.director-portrait { object-position: 55% 36%; }
+.doctor-portrait { margin: 0; }
+.doctor-portrait figcaption { margin-top: 6px; }
+.doctor-portrait figcaption a { text-decoration: underline; }
+
+@media (max-width: 700px) {
+  .hero-image.hero-director { object-position: 55% 35%; }
+}

@@ -7,13 +7,13 @@
     <meta name="theme-color" content="#263976" />
     <title>椿参道クリニック｜あなたの毎日に、安心を。</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preload" as="image" href="/images/clinic-doctor-hero.png" />
+    <link rel="preload" as="image" href="/images/director-abe.jpg" />
     <link rel="stylesheet" href="/src/style.css" />
     <link rel="stylesheet" href="/src/reference.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">本文へ移動</a>
-    <div class="sample-banner">こちらはサイト制作サンプルです。医院情報・画像は仮の内容です。</div>
+    <div class="sample-banner">こちらはサイト制作サンプルです。診療時間や所在地など、一部の医院情報と施設画像は仮の内容です。</div>
     <header class="header">
       <a class="brand" href="#" aria-label="椿参道クリニック ホーム"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 39V20M24 30c-12 0-16-8-16-15 10-1 16 5 16 15Zm0-7c0-10 5-16 15-16 1 10-5 16-15 16Z"/><path d="M15 40h18"/></svg></span><span>椿参道クリニック<small>TSUBAKI SANDO CLINIC</small></span></a>
       <nav class="nav" id="site-nav" aria-label="メインメニュー">
@@ -25,7 +25,7 @@
     </header>
     <main id="main">
       <section class="hero" aria-labelledby="hero-title">
-        <img class="hero-image" src="/images/clinic-doctor-hero.png" alt="明るいクリニックで迎える架空の医師のイメージ" fetchpriority="high" />
+        <img class="hero-image hero-director" src="/images/director-abe.jpg" alt="院長の阿部陽介" fetchpriority="high" />
         <div class="hero-shade"></div>
         <div class="hero-room atlas-photo top-right" role="img" aria-label="診察室のイメージ" hidden></div>
         <div class="hero-content"><p class="eyebrow">地域の皆さまの、身近なかかりつけ医として</p><h1 id="hero-title"><span>この街で、</span><span>一人ひとりに寄り添う。</span><br><span>わかりやすく、</span><span>丁寧な診療を。</span></h1><ul class="hero-points"><li><span data-icon="stethoscope"></span>日々の不調から、生活習慣病まで</li><li><span data-icon="heart"></span>小さな不安も、気軽に相談できる場所に</li><li><span data-icon="shield"></span>プライバシーと心地よさに配慮した空間</li></ul></div>
@@ -46,7 +46,7 @@
         <aside class="mini-information"><h3>クリニック案内 <span>Information</span></h3><dl><dt>診療科目</dt><dd>内科・生活習慣病・健康相談</dd><dt>診療時間</dt><dd>9:00–12:30 / 14:30–18:00</dd><dt>休診日</dt><dd>水曜・日曜・祝日、土曜午後</dd><dt>アクセス</dt><dd>こもれび駅 徒歩3分（仮設定）</dd></dl><a href="#schedule" class="small-outline">診療時間・アクセスを詳しく見る <span>→</span></a></aside>
       </section>
 
-      <div class="photo-strip" aria-label="クリニックのイメージ"><div><img src="/images/clinic-hero.png" loading="lazy" alt="待合室のイメージ"></div><div class="atlas-photo top-right" role="img" aria-label="診察室のイメージ"></div><div class="atlas-photo top-left" role="img" aria-label="架空の医師のイメージ"></div><div class="atlas-photo bottom-left" role="img" aria-label="検査設備のイメージ"></div><div class="atlas-photo bottom-right" role="img" aria-label="外観のイメージ"></div></div>
+      <div class="photo-strip" aria-label="クリニックのイメージ"><div><img src="/images/clinic-hero.png" loading="lazy" alt="待合室のイメージ"></div><div class="atlas-photo top-right" role="img" aria-label="診察室のイメージ"></div><div><img class="director-portrait" src="/images/director-abe.jpg" loading="lazy" alt="院長の阿部陽介"></div><div class="atlas-photo bottom-left" role="img" aria-label="検査設備のイメージ"></div><div class="atlas-photo bottom-right" role="img" aria-label="外観のイメージ"></div></div>
 
       <section id="medical" class="medical container section">
         <div class="section-heading"><p class="eyebrow">MEDICAL CARE</p><h2>診療のご案内</h2><p>ちょっとした不調から、<br>毎日の健康管理まで。</p><p class="body-copy">「何科に行けばいいかわからない」<br>そんなときも、まずはご相談ください。</p><a class="text-link" href="#reservation">初めて受診される方へ <span>↗</span></a></div>
@@ -80,7 +80,10 @@
       </section>
 
       <section id="doctor" class="doctor container section">
-        <div class="doctor-photo atlas-photo top-left" role="img" aria-label="院長紹介用の架空の医師イメージ"><span>院長写真のイメージ</span></div>
+        <figure class="doctor-portrait">
+          <img class="doctor-photo director-portrait" src="/images/director-abe.jpg" loading="lazy" alt="院長の阿部陽介">
+          <figcaption class="sample-note">写真出典 <a href="https://www.saijo-c-hospital.jp/news/23322/">西条中央病院</a></figcaption>
+        </figure>
         <div class="doctor-content"><p class="eyebrow">MESSAGE FROM THE DIRECTOR</p><h2>一人ひとりに向き合う、<br>あなたのかかりつけ医に。</h2><p>はじめまして。椿参道クリニックのホームページを<br class="desktop-only">ご覧いただき、ありがとうございます。</p><p>体調がすぐれないとき、不安な気持ちのとき、<br class="desktop-only">気軽に立ち寄れる場所でありたい。<br>そんな想いを込めて、このクリニックをつくりました。</p><p>地域の皆さまとのつながりを大切にしながら、<br class="desktop-only">毎日の健やかな暮らしを支えてまいります。</p><div class="doctor-name"><small>椿参道クリニック 院長</small><strong>阿部陽介</strong></div>
           <details class="career"><summary>院長の経歴 <span>＋</span></summary><div><p>実際の経歴に差し替えるためのサンプルです。</p><dl><dt>20XX年</dt><dd>医学部 卒業</dd><dt>20XX年</dt><dd>地域の基幹病院 内科勤務</dd><dt>20XX年</dt><dd>地域医療・外来診療に従事</dd><dt>20XX年</dt><dd>椿参道クリニック 開院</dd></dl></div></details>
         </div>
